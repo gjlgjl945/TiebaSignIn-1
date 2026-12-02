@@ -3,7 +3,7 @@ name: Daily Tieba Sign-In
 on:
   workflow_dispatch:
   schedule:
-    - cron: '28 22 * * *'  # UTC 22:30 = 北京时间次日 06:30
+    - cron: '28 10 * * *'
 
 jobs:
   signin:
